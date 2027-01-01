@@ -1,6 +1,6 @@
 ### Hi, I’m NatChaos 👋
 
-**I’m an indie game developer (running Normal Dream Stuido) who loves turning ideas into playable worlds 🎮**
+**I’m an indie game developer (running Normal Dream Studio) who loves turning ideas into playable worlds 🎮**
 
 - Currently launching **Timber Crown** a 2.5D base-defense & kingdom survival game for Android where you build your keep, command troops, upgrade through the ages, and survive the winter bosses.
 
