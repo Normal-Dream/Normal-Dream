@@ -2,11 +2,11 @@
 
 **I’m an indie game developer who loves turning ideas into playable worlds 🎮**
 
-- Currently launching **Timber Crown** — a 2.5D base-defense & kingdom survival game for Android where you build your keep, command troops, upgrade through the ages, and survive the winter bosses.
+- Currently launching **Timber Crown** a 2.5D base-defense & kingdom survival game for Android where you build your keep, command troops, upgrade through the ages, and survive the winter bosses.
 
 - I enjoy crafting every part of a game: core gameplay loops, boss fights, UI polish, balance tuning, and shipping to real players. ⚙️
 
-- More games and experiments coming soon — always learning, iterating, and building the next thing. 🚀
+- More games and experiments coming soon...always learning, iterating, and building the next thing. 🚀
 
 - **Links:** [Website](https://normal-dream.github.io/) · [Timber Crown Privacy Policy](https://normal-dream.github.io/timber-crown/privacy)
 
